@@ -1,0 +1,3 @@
+Linea 1: inicio del proyecto
+Linea2: configuracion
+Linea3: fin
